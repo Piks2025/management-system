@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Mr. Cruiser",
+    "slug": "mr-cruiser",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1F3A"
+      }
+    }
+  }
+}
